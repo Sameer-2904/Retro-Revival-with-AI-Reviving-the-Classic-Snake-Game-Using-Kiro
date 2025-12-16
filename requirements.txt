@@ -1,0 +1,15 @@
+# Retro Revival AI Snake Game Dependencies
+# Minimal requirements for retro gaming experience
+
+pygame>=2.5.0
+# Core game engine for retro-style graphics and input handling
+# Provides pixel-perfect rendering and classic game loop functionality
+
+# Optional dependencies for enhanced features:
+# numpy>=1.24.0  # For advanced AI calculations (uncomment if needed)
+# pillow>=9.0.0  # For image processing effects (uncomment if needed)
+
+# Development dependencies (for testing and debugging):
+# pytest>=7.0.0  # For unit testing AI logic
+# black>=22.0.0  # For code formatting
+# flake8>=5.0.0  # For code linting
